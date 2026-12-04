@@ -1,4 +1,5 @@
-[![][website-badge]][website]
+<!-- [![][website-badge]][website] -->
+[![committers.top badge][committers-badge]][committers-link]
 [![][profile-views-badge]][profile-views-link]
 
 # Zlatan Stajic
@@ -39,7 +40,7 @@ See my complete portfolio, open-source work, and project details at:
 
 ## 🎓 Certifications
 
-- Ten [Anthropic Certificates][anthropic-courses]
+- Fourteen [Anthropic Certificates][anthropic-courses]
 - Two [Oracle Academy Certificates][oracle-academy-courses]
 - Two [LinkedIn Learning Certificates][linkedin-courses]
 
@@ -82,3 +83,6 @@ See my complete portfolio, open-source work, and project details at:
 [linkedin]: https://www.linkedin.com/in/zlatanstajic/
 [instagram]: https://instagram.com/zlatanshere
 [youtube]: https://youtube.com/@zlatanshere
+
+[committers-badge]: https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fuser-badge.committers.top%2Fserbia%2Fzlatanstajic.svg&query=substring-after%28%2F%2F%2A%5Blocal-name%28%29%3D%27title%27%5D%2C+%27%3A+%27%29&label=committers.top+rank&color=blue&style=for-the-badge
+[committers-link]: https://user-badge.committers.top/serbia/zlatanstajic
